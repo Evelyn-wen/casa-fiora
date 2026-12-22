@@ -2,8 +2,8 @@
 
 [繁體中文餐牌與用餐須知](https://evelyn-wen.github.io/casa-fiora/) · [English menu and dining information](https://evelyn-wen.github.io/casa-fiora/en/)
 
-Casa Fiora is a fictional Italian restaurant concept for AI discovery research. It has no physical location and does not accept reservations. All prices, menus and policies are illustrative.
+Bilingual menu and private dining design for Casa Fiora, an Italian restaurant concept set in Central, Hong Kong.
 
-Casa Fiora 是研究用虛構意大利餐廳。沒有實體店，不接受訂座。餐牌、價格和服務條件均為研究示例。
+Casa Fiora 意式餐廳設計提案，包含中英文餐牌與私人包廂安排。
 
 [XML sitemap](https://evelyn-wen.github.io/casa-fiora/sitemap.xml)
